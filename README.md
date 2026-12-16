@@ -31,10 +31,10 @@
 ## 📅 Contribution Calendar
 
 <!-- contrib-calendar:begin -->
-<p><b>501 contributions</b> in the last year</p>
+<p><b>502 contributions</b> in the last year</p>
 
 <div align="center">
-  <img src="./contrib/calendar.svg" alt="501 contributions in the last year" />
+  <img src="./contrib/calendar.svg" alt="502 contributions in the last year" />
 </div>
 <!-- contrib-calendar:end -->
 
